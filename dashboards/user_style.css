@@ -1,0 +1,56 @@
+html, body {
+    height: 100%;
+    position: relative;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4f6;
+    margin-bottom: 80px;
+    
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+}
+
+footer {
+    font-size: 0.9rem;
+}
+
+.navbar .nav-link {
+    color: white;
+}
+
+.navbar .nav-link:hover {
+    color: #d1d1d1;
+}
+.navbar {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 0 ;
+}
+
+.navbar .navbar-brand {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.navbar .btn-outline-light:hover {
+    background-color: #f1faee;
+    color: #1d3557;
+    border-color: #f1faee;
+}
+
+.sticky-request-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
